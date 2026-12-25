@@ -238,7 +238,7 @@ page and the Zenodo archive):
    TP = peaks with manual_label = true  and score ≥ threshold (and COR ≥ 5%)
    FP = peaks with manual_label = false and score ≥ threshold (and COR ≥ 5%)
    FN = peaks with manual_label = true  and score <  threshold (or COR <  5%)
-   FPR = FP / (FP + TP)
+   FPR = FP / (FP + TN)
    FNR = FN / (FN + TP)
    ```
 5. The resulting FPR and FNR should match those reported in the paper within
